@@ -1,0 +1,5 @@
+Date/Heure;Type;Action;Etat Feu;Scenario;ID Véhicule;X;Y;Vitesse
+2026-02-01 12:25:06;SYSTEME;Démarrage;-;Circulation normale;N/A;0.0;0.0;0.0
+2026-02-01 12:25:08;BOUTON;Play;VERT;Circulation normale;N/A;0.0;0.0;0.0
+2026-02-01 12:27:00;SYSTEME;Démarrage;-;Circulation normale;N/A;0.0;0.0;0.0
+2026-02-01 12:27:03;BOUTON;Play;VERT;Circulation normale;N/A;0.0;0.0;0.0
